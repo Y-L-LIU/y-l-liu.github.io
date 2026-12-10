@@ -1,9 +1,41 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"USENIX Sec":
+  color: "#0E5484"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"NDSS":
+  color: "#0E5484"
 
-"Vision":
-  color: "#009f36"
+"IEEE S&P":
+  color: "#0E5484"
+
+"AAAI":
+  color: "#1B6CA8"
+
+"ICLR":
+  color: "#1B6CA8"
+
+"NeurIPS":
+  color: "#1B6CA8"
+
+"ACL":
+  color: "#1B6CA8"
+
+"KDD":
+  color: "#1B6CA8"
+
+"ACM MM":
+  color: "#1B6CA8"
+
+"EMNLP":
+  color: "#2E7D6F"
+
+"JBHI":
+  color: "#2E7D6F"
+
+"CCS LAMPS":
+  color: "#4A6FA5"
+
+"Workshop":
+  color: "#6C757D"
+
+"Preprint":
+  color: "#6C757D"
