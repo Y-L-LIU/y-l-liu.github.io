@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Two papers (*AWM*, corresponding author; *TxSum*) were accepted to **EMNLP 2026**!
+Our corresponding-author paper *AWM: Answerable Working Memory for Long-Document VQA Agents* was accepted to **EMNLP 2026**!
